@@ -28,9 +28,11 @@ This project analyzes **51,325 raw global e-commerce records** (2011–2014) to 
 - Use targeted bundles during January–February to smooth out the post-holiday dip and negotiate bulk carrier rates for Standard Class.
 
 ## Dashboard Previews
-[page1_overview.png]
-[page2_sales.png]
-[page3_insights.png]
+[./page1_overview.png]
+
+[./page2_sales.png]
+
+[./page3_insights.png]
 
 ## Files in This Repository
 - `SQL_Queries.sql` — 10 MySQL business analysis queries
